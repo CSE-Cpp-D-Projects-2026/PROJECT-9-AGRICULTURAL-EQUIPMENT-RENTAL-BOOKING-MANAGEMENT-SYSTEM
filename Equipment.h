@@ -79,4 +79,13 @@ public:
             cout << "Invalid price!" << endl;
         }
     }
+    void setCapacity(int newCapacity)
+    {
+        capacity = newCapacity;
+    }
+
+    void setCondition(string newCondition)
+    {
+        condition = newCondition;
+    }
 };
