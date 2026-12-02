@@ -88,4 +88,25 @@ public:
     {
         condition = newCondition;
     }
+
+    void checkAvailability()
+    {
+        if (status == "Available")
+        {
+            cout << "Equipment is available for rent." << endl;
+        }
+        else if (status == "Rented")
+        {
+            cout << "Equipment is currently rented." << endl;
+        }
+        else if (status == "Maintenance")
+        {
+            cout << "Equipment is under maintenance." << endl;
+        }
+        else
+        {
+            cout << "Equipment status is unknown." << endl;
+        }
+    }
+
 };
