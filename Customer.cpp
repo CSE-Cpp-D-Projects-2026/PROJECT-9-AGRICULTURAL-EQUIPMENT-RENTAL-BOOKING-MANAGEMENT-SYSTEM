@@ -30,4 +30,34 @@ string customer::getcname()
 { 
     return cname;
 }
+void customer::updatecustomerdetails()
+{
+    cout<<"Enter new customer name :";
+    getline(cin,cname);
+    cout<<"Enter new customer phone number :";
+    getline(cin,phoneno);
+    cout<<"Enter new customer address :";
+    getline(cin,address);
+    cout<<"Customer details updated successfully!"<<endl;}
+bool customer::searchcustomer(int searchid)
+{
+    if(cid == searchid)
+    {
+        return true;
+    }
+    else
+    {
+        return false;
+    }
+}
+void customer::deletecustomerdetails()
+{
+    cid = 0;
+    cname = "";
+    phoneno = "";
+    address = "";
+    cout<<"Customer details deleted successfully!"<<endl;
+}
+
+
 

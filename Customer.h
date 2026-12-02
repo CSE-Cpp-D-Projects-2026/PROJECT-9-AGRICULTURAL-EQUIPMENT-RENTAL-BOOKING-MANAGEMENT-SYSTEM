@@ -13,6 +13,9 @@ class customer
       void displaycustomerdetails();
       int getcid();
       string getcname();
+      void updatecustomerdetails();
+      bool searchcustomer(int searchid);
+      void deletecustomerdetails();
 };
 
 
